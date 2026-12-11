@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                      https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+  version="6.1"
+  metadata-complete="true">
+
+  <display-name>Welcome to Tomcat</display-name>
+  <description>Welcome to Tomcat</description>
+
+  <servlet>
+    <servlet-name>APILoginServlet</servlet-name>
+    <servlet-class>ut.JAR.VRChemistry.API.APILoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>APILoginServlet</servlet-name>
+    <url-pattern>/api/login</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>APIGetQuizConfigServlet</servlet-name>
+    <servlet-class>ut.JAR.VRChemistry.API.APIGetQuizConfigServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>APIGetQuizConfigServlet</servlet-name>
+    <url-pattern>/api/getQuizConfig</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>APISaveGradeServlet</servlet-name>
+    <servlet-class>ut.JAR.VRChemistry.API.APISaveGradeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>APISaveGradeServlet</servlet-name>
+    <url-pattern>/api/saveGrade</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>APIUpdateQuizConfigServlet</servlet-name>
+    <servlet-class>ut.JAR.VRChemistry.API.APIUpdateQuizConfigServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>APIUpdateQuizConfigServlet</servlet-name>
+    <url-pattern>/api/updateQuizConfig</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>APIGetQuizzesByTypeServlet</servlet-name>
+    <servlet-class>ut.JAR.VRChemistry.API.APIGetQuizzesByTypeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>APIGetQuizzesByTypeServlet</servlet-name>
+    <url-pattern>/api/getQuizzesByType</url-pattern>
+  </servlet-mapping>
+
+</web-app>

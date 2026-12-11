@@ -1,0 +1,27 @@
+index,slug,title,description,file
+1,beaker,Sci-fi beaker,Transparent vessel with glowing measurement bands.,001_beaker.blend
+2,test_tube_rack,Test tube rack,Rack with glowing sample tubes.,002_test_tube_rack.blend
+3,microscope,Microscope,Futuristic analysis microscope with scanner optics.,003_microscope.blend
+4,chemical_bottle,Chemical bottle,Sealed reagent bottle with holographic label.,004_chemical_bottle.blend
+5,biotank,Biotank,Large containment cylinder with suspended specimen.,005_biotank.blend
+6,cryo_tube,Cryo tube,Vertical cryogenic storage capsule.,006_cryo_tube.blend
+7,centrifuge,Centrifuge,Compact rotor machine with glowing chamber.,007_centrifuge.blend
+8,hologram_table,Hologram table,Projection table with molecular hologram.,008_hologram_table.blend
+9,sample_crate,Sample crate,Reinforced case for specimen cartridges.,009_sample_crate.blend
+10,hazard_cabinet,Hazard cabinet,Tall storage cabinet with warning lights.,010_hazard_cabinet.blend
+11,scanner_gate,Scanner gate,Arch scanner for biological samples.,011_scanner_gate.blend
+12,lab_console,Lab console,Control terminal with glowing panels.,012_lab_console.blend
+13,robot_arm,Robot arm,Articulated lab manipulator arm.,013_robot_arm.blend
+14,incubator,Incubator,Growth chamber with sample trays.,014_incubator.blend
+15,dna_sequencer,DNA sequencer,Sequencing machine with vial array.,015_dna_sequencer.blend
+16,fume_hood,Fume hood,Ventilated sci-fi work hood.,016_fume_hood.blend
+17,petri_stack,Petri dish stack,Stacked dishes with glowing cultures.,017_petri_stack.blend
+18,pipette_station,Pipette station,Precision liquid-handling stand.,018_pipette_station.blend
+19,reactor_core,Mini reactor core,Small contained glowing reaction vessel.,019_reactor_core.blend
+20,specimen_vault,Specimen vault,Secure cylindrical vault for rare samples.,020_specimen_vault.blend
+21,sterilizer,Sterilizer,UV sterilizer chamber.,021_sterilizer.blend
+22,data_terminal,Data terminal,Standing lab screen and keyboard.,022_data_terminal.blend
+23,medical_scanner_bed,Medical scanner bed,Scanning bed for sci-fi diagnostics.,023_medical_scanner_bed.blend
+24,bio_printer,Bio-printer,Machine for printing tissue samples.,024_bio_printer.blend
+25,laser_spectrometer,Laser spectrometer,Optical table with beam emitter.,025_laser_spectrometer.blend
+26,containment_pod,Containment pod,Horizontal sealed pod for dangerous material.,026_containment_pod.blend

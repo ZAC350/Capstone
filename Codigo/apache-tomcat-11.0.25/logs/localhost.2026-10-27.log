@@ -1,0 +1,1077 @@
+27-Oct-2026 02:09:21.834 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 02:09:21.834 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 02:09:21.837 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@59bbe88a')
+27-Oct-2026 02:29:38.121 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 02:29:38.121 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 02:29:58.971 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 02:29:58.971 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 02:29:58.973 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4527f70a')
+27-Oct-2026 02:31:30.445 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 02:31:30.445 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 02:31:30.447 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@707b1a44')
+27-Oct-2026 03:55:37.537 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 03:55:37.537 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 03:55:37.540 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4527f70a')
+27-Oct-2026 04:02:21.239 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:02:21.239 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:02:31.514 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:02:31.515 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:02:31.516 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@527fc8e')
+27-Oct-2026 04:05:28.656 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:05:28.656 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:05:32.343 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:05:32.343 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:05:32.344 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@f88bfbe')
+27-Oct-2026 04:12:19.807 SEVERE [http-nio-8080-exec-2] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [57] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendRes cannot be resolved
+54: 					if(student.compareTo(studentRes.getString(1)) != 0){
+55: 						student = studentRes.getString(1);
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+
+
+An error occurred at line: [59] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendList cannot be resolved
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+61: 						<li>
+62: 							ID: <%=student%>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [57] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendRes cannot be resolved
+54: 					if(student.compareTo(studentRes.getString(1)) != 0){
+55: 						student = studentRes.getString(1);
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+
+
+An error occurred at line: [59] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendList cannot be resolved
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+61: 						<li>
+62: 							ID: <%=student%>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:12:24.110 SEVERE [http-nio-8080-exec-7] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:12:31.136 SEVERE [http-nio-8080-exec-5] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:15:58.899 SEVERE [http-nio-8080-exec-8] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [57] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendRes cannot be resolved
+54: 					if(student.compareTo(studentRes.getString(1)) != 0){
+55: 						student = studentRes.getString(1);
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+
+
+An error occurred at line: [59] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendList cannot be resolved
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+61: 						<li>
+62: 							ID: <%=student%>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [57] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendRes cannot be resolved
+54: 					if(student.compareTo(studentRes.getString(1)) != 0){
+55: 						student = studentRes.getString(1);
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+
+
+An error occurred at line: [59] in the jsp file: [/VRChemistry/VRC_Studentlist.jsp]
+friendList cannot be resolved
+56: 						applicationDBAuthenticationGoodComplete appStudent = new applicationDBAuthenticationGoodComplete();
+57: 						ResultSet studentList = appStudent.selectStudent(friendRes.getString(2));
+58: 
+59: 						if (friendList.next()) {
+60: 	%>
+61: 						<li>
+62: 							ID: <%=student%>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:19:25.150 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:19:25.150 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:19:40.232 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:19:40.233 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:19:40.236 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@440e3ce6')
+27-Oct-2026 04:24:26.708 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:24:26.708 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:24:29.490 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:24:29.490 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:24:29.491 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@7132a9dc')
+27-Oct-2026 04:24:35.775 SEVERE [http-nio-8080-exec-3] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [An exception occurred processing [VRChemistry/VRC_Studentlist.jsp] at line [47]
+
+44: 				<ul>
+45: 	<%
+46: 				//Draw student list
+47: 				ResultSet studentRes = appDBauth.selectStudentList(userName);
+48: 				String student="";
+49: 				boolean hasstudents = false;
+50: 				
+
+
+Stacktrace:] with root cause
+	java.lang.NoSuchMethodError: 'java.sql.ResultSet ut.JAR.VRChemistry.applicationDBAuthenticationGoodComplete.selectStudentList(java.lang.String)'
+		at org.apache.jsp.VRChemistry.VRC_005fStudentlist_jsp._jspService(VRC_005fStudentlist_jsp.java:178)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:67)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:27:07.713 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:27:07.713 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:27:10.945 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:27:10.945 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:27:10.947 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@57435801')
+27-Oct-2026 04:30:29.225 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:30:29.225 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:30:32.267 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:30:32.267 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:30:32.269 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@57435801')
+27-Oct-2026 04:31:21.833 SEVERE [http-nio-8080-exec-5] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [/VRChemistry/VRC_Grades.jsp (line: [55], column: [6]) Unterminated [&lt;%] tag] with root cause
+	org.apache.jasper.JasperException: /VRChemistry/VRC_Grades.jsp (line: [55], column: [6]) Unterminated [&lt;%] tag
+		at org.apache.jasper.compiler.DefaultErrorHandler.jspError(DefaultErrorHandler.java:31)
+		at org.apache.jasper.compiler.ErrorDispatcher.dispatch(ErrorDispatcher.java:268)
+		at org.apache.jasper.compiler.ErrorDispatcher.jspError(ErrorDispatcher.java:91)
+		at org.apache.jasper.compiler.Parser.parseScriptlet(Parser.java:785)
+		at org.apache.jasper.compiler.Parser.parseElements(Parser.java:1397)
+		at org.apache.jasper.compiler.Parser.parse(Parser.java:135)
+		at org.apache.jasper.compiler.ParserController.doParse(ParserController.java:264)
+		at org.apache.jasper.compiler.ParserController.parse(ParserController.java:109)
+		at org.apache.jasper.compiler.Compiler.generateJava(Compiler.java:194)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:367)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:34:27.487 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:34:27.487 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:34:30.487 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:34:30.487 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:34:30.490 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@7132a9dc')
+27-Oct-2026 04:34:34.563 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/VRChemistry/VRC_Grades.jsp]
+The method selectGrades(String) is undefined for the type applicationDBAuthenticationGoodComplete
+50: 						</tr>
+51: 	<%
+52: 					// Asumiendo que selectGrades existe en tu clase Java
+53: 					ResultSet grades = appDBauth.selectGrades(studentId);
+54: 					
+55: 					boolean hasGrades = false;
+56: 					while(grades.next()){
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/VRChemistry/VRC_Grades.jsp]
+The method selectGrades(String) is undefined for the type applicationDBAuthenticationGoodComplete
+50: 						</tr>
+51: 	<%
+52: 					// Asumiendo que selectGrades existe en tu clase Java
+53: 					ResultSet grades = appDBauth.selectGrades(studentId);
+54: 					
+55: 					boolean hasGrades = false;
+56: 					while(grades.next()){
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:38:55.545 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:38:55.545 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:38:58.559 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:38:58.559 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:38:58.561 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@57435801')
+27-Oct-2026 04:41:01.923 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:41:01.923 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:41:04.757 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:41:04.757 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:41:04.758 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@707b1a44')
+27-Oct-2026 04:42:32.845 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:42:32.845 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:42:35.491 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:42:35.491 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:42:35.492 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@77049094')
+27-Oct-2026 04:51:03.344 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:51:03.344 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:51:03.345 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@1d1cbd0f')
+27-Oct-2026 04:51:32.112 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:52:27.840 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [37] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+next cannot be resolved or is not a field
+34: 			//Call the verifyUser method
+35: 			ResultSet res=appDBauth.verifyUser(userName, currentPage, previousPage);
+36: 			
+37: 			if(res.next){
+38: 				session.setAttribute("currentPage", "VRC_AddStudent.jsp");
+39: 			
+40: 		%>
+
+
+An error occurred at line: [83] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+80: 			}else{
+81: 				session.setAttribute("userName", null);
+82: 				
+83: 				response.sendRedirect(VRC_Login.html);
+84: 			}
+85: 			
+86: 			res.close();
+
+
+An error occurred at line: [90] in the jsp file: [/VRChemistry/VRC_AddStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+87: 			appDBauth.close();
+88: 		}catch(Exception e){
+89: 			e.printStackTrace();
+90: 			response.sendRedirect(VRC_Login.html);
+91: 		}finally{
+92: 			System.out.println("Finally");
+93: 		}
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 04:52:35.009 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:52:35.009 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:52:38.451 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:52:38.451 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:52:38.453 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@fd53053')
+27-Oct-2026 04:53:48.395 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 04:53:48.395 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 04:53:51.858 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 04:53:51.858 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 04:53:51.860 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@57435801')
+27-Oct-2026 04:54:36.226 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [60] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+The method getParamater(String) is undefined for the type HttpServletRequest
+57: 				<%
+58: 				}
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+
+
+An error occurred at line: [61] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+removeUser cannot be resolved to a variable
+58: 				}
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+64: 				%>
+
+
+An error occurred at line: [62] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+Duplicate local variable removed
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+64: 				%>
+65: 						<script>
+
+
+An error occurred at line: [75] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+Syntax error, insert ";" to complete Statement
+72: 				%>
+73: 				</table>
+74: 				<%
+75: 				removeRes.close()
+76: 			}else{
+77: 				session.setAttribute("userName", null);
+78: 				
+
+
+An error occurred at line: [79] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+76: 			}else{
+77: 				session.setAttribute("userName", null);
+78: 				
+79: 				response.sendRedirect(VRC_Login.html);
+80: 			}
+81: 			res.close();
+82: 			appDBauth.close();
+
+
+An error occurred at line: [85] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+82: 			appDBauth.close();
+83: 		}catch(Exception e){
+84: 			e.printStackTrace();
+85: 			response.sendRedirect(VRC_Login.html);
+86: 		}finally{
+87: 			System.out.println("Finally");
+88: 		}
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [60] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+The method getParamater(String) is undefined for the type HttpServletRequest
+57: 				<%
+58: 				}
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+
+
+An error occurred at line: [61] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+removeUser cannot be resolved to a variable
+58: 				}
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+64: 				%>
+
+
+An error occurred at line: [62] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+Duplicate local variable removed
+59: 				
+60: 				String removeStdnt = request.getParamater("removeStdnt");
+61: 				if(removeUser!=null){
+62: 					boolean removed =appDBauth.removeStudent(removeStdnt);
+63: 					if(removed){
+64: 				%>
+65: 						<script>
+
+
+An error occurred at line: [75] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+Syntax error, insert ";" to complete Statement
+72: 				%>
+73: 				</table>
+74: 				<%
+75: 				removeRes.close()
+76: 			}else{
+77: 				session.setAttribute("userName", null);
+78: 				
+
+
+An error occurred at line: [79] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+76: 			}else{
+77: 				session.setAttribute("userName", null);
+78: 				
+79: 				response.sendRedirect(VRC_Login.html);
+80: 			}
+81: 			res.close();
+82: 			appDBauth.close();
+
+
+An error occurred at line: [85] in the jsp file: [/VRChemistry/VRC_DeleteStudent.jsp]
+VRC_Login.html cannot be resolved to a type
+82: 			appDBauth.close();
+83: 		}catch(Exception e){
+84: 			e.printStackTrace();
+85: 			response.sendRedirect(VRC_Login.html);
+86: 		}finally{
+87: 			System.out.println("Finally");
+88: 		}
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:72)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:192)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:506)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:373)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 05:01:14.114 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:01:14.114 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:01:17.591 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:01:17.591 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:01:17.593 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@6535117e')
+27-Oct-2026 05:18:54.504 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:18:54.504 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:18:57.561 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:18:57.561 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:18:57.563 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@440e3ce6')
+27-Oct-2026 05:33:53.187 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:33:53.187 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:33:57.539 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:33:57.539 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:33:57.541 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2da66a44')
+27-Oct-2026 05:35:57.671 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:35:57.671 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:37:09.077 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:37:09.077 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:37:09.079 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@59bbe88a')
+27-Oct-2026 05:40:55.979 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:40:55.979 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:40:58.604 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:40:58.604 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:40:58.606 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2da66a44')
+27-Oct-2026 05:53:31.376 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:53:31.376 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:53:35.160 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:53:35.160 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:53:35.162 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4527f70a')
+27-Oct-2026 05:53:52.569 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:53:52.569 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:53:55.124 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:53:55.124 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:53:55.127 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@707b1a44')
+27-Oct-2026 05:56:30.751 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:56:30.751 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:56:33.411 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:56:33.411 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:56:33.413 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@fd53053')
+27-Oct-2026 05:58:13.423 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 05:58:13.423 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 05:58:16.639 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 05:58:16.639 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 05:58:16.641 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@57435801')
+27-Oct-2026 06:00:36.762 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 06:00:36.762 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 06:00:40.445 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 06:00:40.445 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 06:00:40.448 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@707b1a44')
+27-Oct-2026 06:02:50.970 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 06:02:50.970 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 06:02:54.612 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 06:02:54.612 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 06:02:54.614 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@527fc8e')
+27-Oct-2026 06:06:48.217 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 06:06:48.217 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 06:06:51.065 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 06:06:51.065 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 06:06:51.066 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@3e67f5f2')
+27-Oct-2026 06:20:58.806 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 06:20:58.806 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 06:29:21.506 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 06:29:21.506 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 06:29:21.509 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4527f70a')
+27-Oct-2026 06:31:33.447 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 06:31:33.448 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 06:31:36.515 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 06:31:36.515 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 06:31:36.517 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@6fa13e6')
+27-Oct-2026 10:12:01.271 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 10:12:01.271 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+27-Oct-2026 10:12:04.529 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 10:12:04.529 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 10:12:04.531 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@1d1cbd0f')
+27-Oct-2026 10:12:12.747 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+27-Oct-2026 10:12:12.747 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+27-Oct-2026 10:12:12.749 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@7132a9dc')
+27-Oct-2026 10:28:37.375 SEVERE [http-nio-8080-exec-9] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [] threw exception [/VRChemistry/VRC_AdminModify.jsp (line: [155], column: [5]) Unterminated [&lt;%] tag] with root cause
+	org.apache.jasper.JasperException: /VRChemistry/VRC_AdminModify.jsp (line: [155], column: [5]) Unterminated [&lt;%] tag
+		at org.apache.jasper.compiler.DefaultErrorHandler.jspError(DefaultErrorHandler.java:31)
+		at org.apache.jasper.compiler.ErrorDispatcher.dispatch(ErrorDispatcher.java:268)
+		at org.apache.jasper.compiler.ErrorDispatcher.jspError(ErrorDispatcher.java:91)
+		at org.apache.jasper.compiler.Parser.parseScriptlet(Parser.java:785)
+		at org.apache.jasper.compiler.Parser.parseElements(Parser.java:1397)
+		at org.apache.jasper.compiler.Parser.parse(Parser.java:135)
+		at org.apache.jasper.compiler.ParserController.doParse(ParserController.java:264)
+		at org.apache.jasper.compiler.ParserController.parse(ParserController.java:109)
+		at org.apache.jasper.compiler.Compiler.generateJava(Compiler.java:194)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:367)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:345)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:331)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:602)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:354)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:302)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:716)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:395)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1746)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1148)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+27-Oct-2026 12:05:01.125 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+27-Oct-2026 12:05:01.125 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()

@@ -1,0 +1,119 @@
+atomic_number,symbol,name,item,reason,file
+1,H,Hydrogen,water droplet,Hydrogen is part of water.,001_H_Hydrogen_everyday_item.blend
+2,He,Helium,party balloon,Helium fills floating balloons.,002_He_Helium_everyday_item.blend
+3,Li,Lithium,phone battery,Lithium-ion batteries power phones.,003_Li_Lithium_everyday_item.blend
+4,Be,Beryllium,speaker cone,Beryllium is used in premium speaker tweeters.,004_Be_Beryllium_everyday_item.blend
+5,B,Boron,borosilicate glass cup,Boron is used in heat-resistant glass.,005_B_Boron_everyday_item.blend
+6,C,Carbon,pencil graphite,Graphite pencil cores are carbon.,006_C_Carbon_everyday_item.blend
+7,N,Nitrogen,snack bag,Nitrogen keeps packaged food fresh.,007_N_Nitrogen_everyday_item.blend
+8,O,Oxygen,breathing mask,Oxygen is used for breathing support.,008_O_Oxygen_everyday_item.blend
+9,F,Fluorine,toothpaste tube,Fluoride compounds help protect teeth.,009_F_Fluorine_everyday_item.blend
+10,Ne,Neon,neon sign,Neon glows in illuminated signs.,010_Ne_Neon_everyday_item.blend
+11,Na,Sodium,salt shaker,Table salt contains sodium.,011_Na_Sodium_everyday_item.blend
+12,Mg,Magnesium,fire starter,Magnesium burns brightly in fire starters.,012_Mg_Magnesium_everyday_item.blend
+13,Al,Aluminium,soda can,Aluminium is used for beverage cans.,013_Al_Aluminium_everyday_item.blend
+14,Si,Silicon,computer chip,Silicon is the base of microchips.,014_Si_Silicon_everyday_item.blend
+15,P,Phosphorus,matchbox,Phosphorus compounds are used in matches.,015_P_Phosphorus_everyday_item.blend
+16,S,Sulfur,garden fertilizer bag,Sulfur is a plant nutrient and soil additive.,016_S_Sulfur_everyday_item.blend
+17,Cl,Chlorine,pool tablet,Chlorine disinfects pools.,017_Cl_Chlorine_everyday_item.blend
+18,Ar,Argon,light bulb,Argon fills many light bulbs.,018_Ar_Argon_everyday_item.blend
+19,K,Potassium,banana,Bananas are known for potassium content.,019_K_Potassium_everyday_item.blend
+20,Ca,Calcium,milk carton,Milk is associated with calcium.,020_Ca_Calcium_everyday_item.blend
+21,Sc,Scandium,bike frame,Scandium alloys appear in lightweight sports gear.,021_Sc_Scandium_everyday_item.blend
+22,Ti,Titanium,eyeglass frame,Titanium is used in strong light frames.,022_Ti_Titanium_everyday_item.blend
+23,V,Vanadium,wrench,Vanadium strengthens tool steel.,023_V_Vanadium_everyday_item.blend
+24,Cr,Chromium,chrome faucet,Chromium gives chrome plating its shine.,024_Cr_Chromium_everyday_item.blend
+25,Mn,Manganese,alkaline battery,Manganese dioxide is used in alkaline batteries.,025_Mn_Manganese_everyday_item.blend
+26,Fe,Iron,iron skillet,Cast iron cookware is mostly iron.,026_Fe_Iron_everyday_item.blend
+27,Co,Cobalt,blue glass bead,Cobalt compounds make vivid blue glass.,027_Co_Cobalt_everyday_item.blend
+28,Ni,Nickel,rechargeable battery,Nickel appears in rechargeable batteries.,028_Ni_Nickel_everyday_item.blend
+29,Cu,Copper,copper wire,Copper wiring is common in electronics.,029_Cu_Copper_everyday_item.blend
+30,Zn,Zinc,galvanized nail,Zinc coats galvanized steel.,030_Zn_Zinc_everyday_item.blend
+31,Ga,Gallium,LED chip,Gallium compounds are used in LEDs.,031_Ga_Gallium_everyday_item.blend
+32,Ge,Germanium,camera lens,Germanium is used in infrared optics.,032_Ge_Germanium_everyday_item.blend
+33,As,Arsenic,sealed wood sample,Arsenic compounds were used in treated wood.,033_As_Arsenic_everyday_item.blend
+34,Se,Selenium,solar cell,Selenium appears in some photovoltaic materials.,034_Se_Selenium_everyday_item.blend
+35,Br,Bromine,photo film roll,Silver bromide is used in photographic film.,035_Br_Bromine_everyday_item.blend
+36,Kr,Krypton,flashlight bulb,Krypton can fill high-performance bulbs.,036_Kr_Krypton_everyday_item.blend
+37,Rb,Rubidium,atomic clock,Rubidium vapor is used in compact atomic clocks.,037_Rb_Rubidium_everyday_item.blend
+38,Sr,Strontium,red firework,Strontium salts make red fireworks.,038_Sr_Strontium_everyday_item.blend
+39,Y,Yttrium,red screen pixel,Yttrium compounds help make red phosphors.,039_Y_Yttrium_everyday_item.blend
+40,Zr,Zirconium,ceramic knife,Zirconia ceramics are used in knives.,040_Zr_Zirconium_everyday_item.blend
+41,Nb,Niobium,superconducting magnet,Niobium alloys are used in superconducting magnets.,041_Nb_Niobium_everyday_item.blend
+42,Mo,Molybdenum,drill bit,Molybdenum strengthens high-speed steel.,042_Mo_Molybdenum_everyday_item.blend
+43,Tc,Technetium,medical scan vial,Technetium-99m is used in medical imaging.,043_Tc_Technetium_everyday_item.blend
+44,Ru,Ruthenium,hard drive disk,Ruthenium is used in data storage layers.,044_Ru_Ruthenium_everyday_item.blend
+45,Rh,Rhodium,car catalytic converter,Rhodium is used in catalytic converters.,045_Rh_Rhodium_everyday_item.blend
+46,Pd,Palladium,car catalytic converter,Palladium is used in catalytic converters.,046_Pd_Palladium_everyday_item.blend
+47,Ag,Silver,silver spoon,Silver is used in tableware and jewelry.,047_Ag_Silver_everyday_item.blend
+48,Cd,Cadmium,old rechargeable battery,Cadmium was used in NiCd batteries.,048_Cd_Cadmium_everyday_item.blend
+49,In,Indium,touchscreen glass,Indium tin oxide coats touchscreens.,049_In_Indium_everyday_item.blend
+50,Sn,Tin,tin can,Tin plating protects cans.,050_Sn_Tin_everyday_item.blend
+51,Sb,Antimony,flame retardant plastic,Antimony compounds are used in flame retardants.,051_Sb_Antimony_everyday_item.blend
+52,Te,Tellurium,solar panel,Cadmium telluride is used in solar panels.,052_Te_Tellurium_everyday_item.blend
+53,I,Iodine,iodized salt,Iodine is added to table salt.,053_I_Iodine_everyday_item.blend
+54,Xe,Xenon,camera flash,Xenon tubes produce bright flashes.,054_Xe_Xenon_everyday_item.blend
+55,Cs,Cesium,atomic clock,Cesium defines atomic time standards.,055_Cs_Cesium_everyday_item.blend
+56,Ba,Barium,x-ray contrast cup,Barium sulfate is used for medical contrast imaging.,056_Ba_Barium_everyday_item.blend
+57,La,Lanthanum,camera lens,Lanthanum glass is used in optical lenses.,057_La_Lanthanum_everyday_item.blend
+58,Ce,Cerium,lighter flint,Cerium-rich mischmetal sparks in lighter flints.,058_Ce_Cerium_everyday_item.blend
+59,Pr,Praseodymium,green glass,Praseodymium colors glass and ceramics.,059_Pr_Praseodymium_everyday_item.blend
+60,Nd,Neodymium,strong magnet,Neodymium magnets are common powerful magnets.,060_Nd_Neodymium_everyday_item.blend
+61,Pm,Promethium,glow gauge,Promethium has been used in luminous gauges.,061_Pm_Promethium_everyday_item.blend
+62,Sm,Samarium,small magnet,Samarium-cobalt magnets are heat resistant.,062_Sm_Samarium_everyday_item.blend
+63,Eu,Europium,red display pixel,Europium phosphors make red display colors.,063_Eu_Europium_everyday_item.blend
+64,Gd,Gadolinium,MRI contrast vial,Gadolinium compounds are used in MRI contrast agents.,064_Gd_Gadolinium_everyday_item.blend
+65,Tb,Terbium,green display pixel,Terbium phosphors make green display colors.,065_Tb_Terbium_everyday_item.blend
+66,Dy,Dysprosium,hard drive magnet,Dysprosium improves high-temperature magnets.,066_Dy_Dysprosium_everyday_item.blend
+67,Ho,Holmium,laser tool,Holmium lasers are used in medical tools.,067_Ho_Holmium_everyday_item.blend
+68,Er,Erbium,fiber optic amplifier,Erbium-doped fibers amplify optical signals.,068_Er_Erbium_everyday_item.blend
+69,Tm,Thulium,portable x-ray source,Thulium can be used in compact radiation sources.,069_Tm_Thulium_everyday_item.blend
+70,Yb,Ytterbium,fiber laser,Ytterbium is used in fiber lasers.,070_Yb_Ytterbium_everyday_item.blend
+71,Lu,Lutetium,PET scanner crystal,Lutetium compounds are used in detector crystals.,071_Lu_Lutetium_everyday_item.blend
+72,Hf,Hafnium,computer chip gate,Hafnium oxide appears in modern chips.,072_Hf_Hafnium_everyday_item.blend
+73,Ta,Tantalum,tiny capacitor,Tantalum capacitors are used in electronics.,073_Ta_Tantalum_everyday_item.blend
+74,W,Tungsten,light bulb filament,Tungsten makes durable filaments.,074_W_Tungsten_everyday_item.blend
+75,Re,Rhenium,jet turbine blade,Rhenium improves superalloys.,075_Re_Rhenium_everyday_item.blend
+76,Os,Osmium,fountain pen tip,Osmium alloys were used for hard pen tips.,076_Os_Osmium_everyday_item.blend
+77,Ir,Iridium,spark plug,Iridium makes durable spark plug tips.,077_Ir_Iridium_everyday_item.blend
+78,Pt,Platinum,platinum ring,Platinum is used in jewelry.,078_Pt_Platinum_everyday_item.blend
+79,Au,Gold,gold ring,Gold is used in jewelry.,079_Au_Gold_everyday_item.blend
+80,Hg,Mercury,thermometer,Mercury was used in thermometers.,080_Hg_Mercury_everyday_item.blend
+81,Tl,Thallium,infrared detector,Thallium compounds are used in specialized detectors.,081_Tl_Thallium_everyday_item.blend
+82,Pb,Lead,car battery,Lead-acid batteries are common in cars.,082_Pb_Lead_everyday_item.blend
+83,Bi,Bismuth,pepto bottle,Bismuth compounds are used in stomach medicine.,083_Bi_Bismuth_everyday_item.blend
+84,Po,Polonium,anti-static brush,Polonium was used in anti-static devices.,084_Po_Polonium_everyday_item.blend
+85,At,Astatine,research vial,Astatine is mainly a research isotope.,085_At_Astatine_everyday_item.blend
+86,Rn,Radon,home radon detector,Radon is detected in homes for safety.,086_Rn_Radon_everyday_item.blend
+87,Fr,Francium,research vial,Francium has no ordinary use; it is represented as a research sample.,087_Fr_Francium_everyday_item.blend
+88,Ra,Radium,vintage clock dial,Radium paint was used on old luminous dials.,088_Ra_Radium_everyday_item.blend
+89,Ac,Actinium,research vial,Actinium is used in research and targeted therapies.,089_Ac_Actinium_everyday_item.blend
+90,Th,Thorium,gas lantern mantle,Thorium was used in lantern mantles.,090_Th_Thorium_everyday_item.blend
+91,Pa,Protactinium,research vial,Protactinium is mostly a research element.,091_Pa_Protactinium_everyday_item.blend
+92,U,Uranium,ceramic glaze tile,Uranium compounds were used in colored glass and glazes.,092_U_Uranium_everyday_item.blend
+93,Np,Neptunium,research vial,Neptunium is mostly a research material.,093_Np_Neptunium_everyday_item.blend
+94,Pu,Plutonium,space battery,Plutonium-238 powers some space probes.,094_Pu_Plutonium_everyday_item.blend
+95,Am,Americium,smoke detector,Americium-241 is used in ionization smoke detectors.,095_Am_Americium_everyday_item.blend
+96,Cm,Curium,research vial,Curium is used in research and alpha sources.,096_Cm_Curium_everyday_item.blend
+97,Bk,Berkelium,research vial,Berkelium is a laboratory research element.,097_Bk_Berkelium_everyday_item.blend
+98,Cf,Californium,neutron source case,Californium is used in neutron sources.,098_Cf_Californium_everyday_item.blend
+99,Es,Einsteinium,research vial,Einsteinium is a laboratory research element.,099_Es_Einsteinium_everyday_item.blend
+100,Fm,Fermium,research vial,Fermium is a laboratory research element.,100_Fm_Fermium_everyday_item.blend
+101,Md,Mendelevium,research vial,Mendelevium is a laboratory research element.,101_Md_Mendelevium_everyday_item.blend
+102,No,Nobelium,research vial,Nobelium is a laboratory research element.,102_No_Nobelium_everyday_item.blend
+103,Lr,Lawrencium,research vial,Lawrencium is a laboratory research element.,103_Lr_Lawrencium_everyday_item.blend
+104,Rf,Rutherfordium,research vial,Rutherfordium is synthetic and research-only.,104_Rf_Rutherfordium_everyday_item.blend
+105,Db,Dubnium,research vial,Dubnium is synthetic and research-only.,105_Db_Dubnium_everyday_item.blend
+106,Sg,Seaborgium,research vial,Seaborgium is synthetic and research-only.,106_Sg_Seaborgium_everyday_item.blend
+107,Bh,Bohrium,research vial,Bohrium is synthetic and research-only.,107_Bh_Bohrium_everyday_item.blend
+108,Hs,Hassium,research vial,Hassium is synthetic and research-only.,108_Hs_Hassium_everyday_item.blend
+109,Mt,Meitnerium,research vial,Meitnerium is synthetic and research-only.,109_Mt_Meitnerium_everyday_item.blend
+110,Ds,Darmstadtium,research vial,Darmstadtium is synthetic and research-only.,110_Ds_Darmstadtium_everyday_item.blend
+111,Rg,Roentgenium,research vial,Roentgenium is synthetic and research-only.,111_Rg_Roentgenium_everyday_item.blend
+112,Cn,Copernicium,research vial,Copernicium is synthetic and research-only.,112_Cn_Copernicium_everyday_item.blend
+113,Nh,Nihonium,research vial,Nihonium is synthetic and research-only.,113_Nh_Nihonium_everyday_item.blend
+114,Fl,Flerovium,research vial,Flerovium is synthetic and research-only.,114_Fl_Flerovium_everyday_item.blend
+115,Mc,Moscovium,research vial,Moscovium is synthetic and research-only.,115_Mc_Moscovium_everyday_item.blend
+116,Lv,Livermorium,research vial,Livermorium is synthetic and research-only.,116_Lv_Livermorium_everyday_item.blend
+117,Ts,Tennessine,research vial,Tennessine is synthetic and research-only.,117_Ts_Tennessine_everyday_item.blend
+118,Og,Oganesson,research vial,Oganesson is synthetic and research-only.,118_Og_Oganesson_everyday_item.blend

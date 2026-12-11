@@ -1,0 +1,119 @@
+atomic_number,symbol,name,pure_form_visual,file
+1,H,Hydrogen,diatomic gas,001_H_Hydrogen_pure_form.blend
+2,He,Helium,noble gas,002_He_Helium_pure_form.blend
+3,Li,Lithium,metallic solid,003_Li_Lithium_pure_form.blend
+4,Be,Beryllium,metallic solid,004_Be_Beryllium_pure_form.blend
+5,B,Boron,metalloid crystals,005_B_Boron_pure_form.blend
+6,C,Carbon,solid allotropes,006_C_Carbon_pure_form.blend
+7,N,Nitrogen,diatomic gas,007_N_Nitrogen_pure_form.blend
+8,O,Oxygen,diatomic gas,008_O_Oxygen_pure_form.blend
+9,F,Fluorine,diatomic gas,009_F_Fluorine_pure_form.blend
+10,Ne,Neon,noble gas,010_Ne_Neon_pure_form.blend
+11,Na,Sodium,metallic solid,011_Na_Sodium_pure_form.blend
+12,Mg,Magnesium,metallic solid,012_Mg_Magnesium_pure_form.blend
+13,Al,Aluminium,metallic solid,013_Al_Aluminium_pure_form.blend
+14,Si,Silicon,metalloid crystals,014_Si_Silicon_pure_form.blend
+15,P,Phosphorus,solid nonmetal crystals,015_P_Phosphorus_pure_form.blend
+16,S,Sulfur,solid nonmetal crystals,016_S_Sulfur_pure_form.blend
+17,Cl,Chlorine,diatomic gas,017_Cl_Chlorine_pure_form.blend
+18,Ar,Argon,noble gas,018_Ar_Argon_pure_form.blend
+19,K,Potassium,metallic solid,019_K_Potassium_pure_form.blend
+20,Ca,Calcium,metallic solid,020_Ca_Calcium_pure_form.blend
+21,Sc,Scandium,metallic solid,021_Sc_Scandium_pure_form.blend
+22,Ti,Titanium,metallic solid,022_Ti_Titanium_pure_form.blend
+23,V,Vanadium,metallic solid,023_V_Vanadium_pure_form.blend
+24,Cr,Chromium,metallic solid,024_Cr_Chromium_pure_form.blend
+25,Mn,Manganese,metallic solid,025_Mn_Manganese_pure_form.blend
+26,Fe,Iron,metallic solid,026_Fe_Iron_pure_form.blend
+27,Co,Cobalt,metallic solid,027_Co_Cobalt_pure_form.blend
+28,Ni,Nickel,metallic solid,028_Ni_Nickel_pure_form.blend
+29,Cu,Copper,metallic solid,029_Cu_Copper_pure_form.blend
+30,Zn,Zinc,metallic solid,030_Zn_Zinc_pure_form.blend
+31,Ga,Gallium,metallic solid,031_Ga_Gallium_pure_form.blend
+32,Ge,Germanium,metalloid crystals,032_Ge_Germanium_pure_form.blend
+33,As,Arsenic,metalloid crystals,033_As_Arsenic_pure_form.blend
+34,Se,Selenium,solid nonmetal crystals,034_Se_Selenium_pure_form.blend
+35,Br,Bromine,liquid,035_Br_Bromine_pure_form.blend
+36,Kr,Krypton,noble gas,036_Kr_Krypton_pure_form.blend
+37,Rb,Rubidium,metallic solid,037_Rb_Rubidium_pure_form.blend
+38,Sr,Strontium,metallic solid,038_Sr_Strontium_pure_form.blend
+39,Y,Yttrium,metallic solid,039_Y_Yttrium_pure_form.blend
+40,Zr,Zirconium,metallic solid,040_Zr_Zirconium_pure_form.blend
+41,Nb,Niobium,metallic solid,041_Nb_Niobium_pure_form.blend
+42,Mo,Molybdenum,metallic solid,042_Mo_Molybdenum_pure_form.blend
+43,Tc,Technetium,radioactive contained sample,043_Tc_Technetium_pure_form.blend
+44,Ru,Ruthenium,metallic solid,044_Ru_Ruthenium_pure_form.blend
+45,Rh,Rhodium,metallic solid,045_Rh_Rhodium_pure_form.blend
+46,Pd,Palladium,metallic solid,046_Pd_Palladium_pure_form.blend
+47,Ag,Silver,metallic solid,047_Ag_Silver_pure_form.blend
+48,Cd,Cadmium,metallic solid,048_Cd_Cadmium_pure_form.blend
+49,In,Indium,metallic solid,049_In_Indium_pure_form.blend
+50,Sn,Tin,metallic solid,050_Sn_Tin_pure_form.blend
+51,Sb,Antimony,metalloid crystals,051_Sb_Antimony_pure_form.blend
+52,Te,Tellurium,metalloid crystals,052_Te_Tellurium_pure_form.blend
+53,I,Iodine,solid nonmetal crystals,053_I_Iodine_pure_form.blend
+54,Xe,Xenon,noble gas,054_Xe_Xenon_pure_form.blend
+55,Cs,Cesium,metallic solid,055_Cs_Cesium_pure_form.blend
+56,Ba,Barium,metallic solid,056_Ba_Barium_pure_form.blend
+57,La,Lanthanum,metallic solid,057_La_Lanthanum_pure_form.blend
+58,Ce,Cerium,metallic solid,058_Ce_Cerium_pure_form.blend
+59,Pr,Praseodymium,metallic solid,059_Pr_Praseodymium_pure_form.blend
+60,Nd,Neodymium,metallic solid,060_Nd_Neodymium_pure_form.blend
+61,Pm,Promethium,radioactive contained sample,061_Pm_Promethium_pure_form.blend
+62,Sm,Samarium,metallic solid,062_Sm_Samarium_pure_form.blend
+63,Eu,Europium,metallic solid,063_Eu_Europium_pure_form.blend
+64,Gd,Gadolinium,metallic solid,064_Gd_Gadolinium_pure_form.blend
+65,Tb,Terbium,metallic solid,065_Tb_Terbium_pure_form.blend
+66,Dy,Dysprosium,metallic solid,066_Dy_Dysprosium_pure_form.blend
+67,Ho,Holmium,metallic solid,067_Ho_Holmium_pure_form.blend
+68,Er,Erbium,metallic solid,068_Er_Erbium_pure_form.blend
+69,Tm,Thulium,metallic solid,069_Tm_Thulium_pure_form.blend
+70,Yb,Ytterbium,metallic solid,070_Yb_Ytterbium_pure_form.blend
+71,Lu,Lutetium,metallic solid,071_Lu_Lutetium_pure_form.blend
+72,Hf,Hafnium,metallic solid,072_Hf_Hafnium_pure_form.blend
+73,Ta,Tantalum,metallic solid,073_Ta_Tantalum_pure_form.blend
+74,W,Tungsten,metallic solid,074_W_Tungsten_pure_form.blend
+75,Re,Rhenium,metallic solid,075_Re_Rhenium_pure_form.blend
+76,Os,Osmium,metallic solid,076_Os_Osmium_pure_form.blend
+77,Ir,Iridium,metallic solid,077_Ir_Iridium_pure_form.blend
+78,Pt,Platinum,metallic solid,078_Pt_Platinum_pure_form.blend
+79,Au,Gold,metallic solid,079_Au_Gold_pure_form.blend
+80,Hg,Mercury,liquid,080_Hg_Mercury_pure_form.blend
+81,Tl,Thallium,metallic solid,081_Tl_Thallium_pure_form.blend
+82,Pb,Lead,metallic solid,082_Pb_Lead_pure_form.blend
+83,Bi,Bismuth,metallic solid,083_Bi_Bismuth_pure_form.blend
+84,Po,Polonium,radioactive contained sample,084_Po_Polonium_pure_form.blend
+85,At,Astatine,radioactive contained sample,085_At_Astatine_pure_form.blend
+86,Rn,Radon,noble gas,086_Rn_Radon_pure_form.blend
+87,Fr,Francium,radioactive contained sample,087_Fr_Francium_pure_form.blend
+88,Ra,Radium,radioactive contained sample,088_Ra_Radium_pure_form.blend
+89,Ac,Actinium,radioactive contained sample,089_Ac_Actinium_pure_form.blend
+90,Th,Thorium,radioactive contained sample,090_Th_Thorium_pure_form.blend
+91,Pa,Protactinium,radioactive contained sample,091_Pa_Protactinium_pure_form.blend
+92,U,Uranium,radioactive contained sample,092_U_Uranium_pure_form.blend
+93,Np,Neptunium,radioactive contained sample,093_Np_Neptunium_pure_form.blend
+94,Pu,Plutonium,radioactive contained sample,094_Pu_Plutonium_pure_form.blend
+95,Am,Americium,radioactive contained sample,095_Am_Americium_pure_form.blend
+96,Cm,Curium,radioactive contained sample,096_Cm_Curium_pure_form.blend
+97,Bk,Berkelium,radioactive contained sample,097_Bk_Berkelium_pure_form.blend
+98,Cf,Californium,radioactive contained sample,098_Cf_Californium_pure_form.blend
+99,Es,Einsteinium,radioactive contained sample,099_Es_Einsteinium_pure_form.blend
+100,Fm,Fermium,radioactive contained sample,100_Fm_Fermium_pure_form.blend
+101,Md,Mendelevium,radioactive contained sample,101_Md_Mendelevium_pure_form.blend
+102,No,Nobelium,radioactive contained sample,102_No_Nobelium_pure_form.blend
+103,Lr,Lawrencium,radioactive contained sample,103_Lr_Lawrencium_pure_form.blend
+104,Rf,Rutherfordium,synthetic contained sample,104_Rf_Rutherfordium_pure_form.blend
+105,Db,Dubnium,synthetic contained sample,105_Db_Dubnium_pure_form.blend
+106,Sg,Seaborgium,synthetic contained sample,106_Sg_Seaborgium_pure_form.blend
+107,Bh,Bohrium,synthetic contained sample,107_Bh_Bohrium_pure_form.blend
+108,Hs,Hassium,synthetic contained sample,108_Hs_Hassium_pure_form.blend
+109,Mt,Meitnerium,synthetic contained sample,109_Mt_Meitnerium_pure_form.blend
+110,Ds,Darmstadtium,synthetic contained sample,110_Ds_Darmstadtium_pure_form.blend
+111,Rg,Roentgenium,synthetic contained sample,111_Rg_Roentgenium_pure_form.blend
+112,Cn,Copernicium,synthetic contained sample,112_Cn_Copernicium_pure_form.blend
+113,Nh,Nihonium,synthetic contained sample,113_Nh_Nihonium_pure_form.blend
+114,Fl,Flerovium,synthetic contained sample,114_Fl_Flerovium_pure_form.blend
+115,Mc,Moscovium,synthetic contained sample,115_Mc_Moscovium_pure_form.blend
+116,Lv,Livermorium,synthetic contained sample,116_Lv_Livermorium_pure_form.blend
+117,Ts,Tennessine,synthetic contained sample,117_Ts_Tennessine_pure_form.blend
+118,Og,Oganesson,noble gas,118_Og_Oganesson_pure_form.blend

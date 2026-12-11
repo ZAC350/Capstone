@@ -1,0 +1,18 @@
+{
+  "ReagentCanister": {
+    "triangles": 4280,
+    "material_sections": 4
+  },
+  "ReactionVessel": {
+    "triangles": 3528,
+    "material_sections": 5
+  },
+  "ContainmentFrame": {
+    "triangles": 4104,
+    "material_sections": 5
+  },
+  "ReagentDock": {
+    "triangles": 1284,
+    "material_sections": 4
+  }
+}

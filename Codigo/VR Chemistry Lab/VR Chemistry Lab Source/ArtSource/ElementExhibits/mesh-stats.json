@@ -1,0 +1,946 @@
+{
+  "Pure/H": {
+    "triangles": 3160,
+    "materials": 4
+  },
+  "Everyday/H": {
+    "triangles": 560,
+    "materials": 1
+  },
+  "Pure/He": {
+    "triangles": 3236,
+    "materials": 4
+  },
+  "Everyday/He": {
+    "triangles": 652,
+    "materials": 2
+  },
+  "Pure/Li": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Li": {
+    "triangles": 1496,
+    "materials": 5
+  },
+  "Pure/Be": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Be": {
+    "triangles": 728,
+    "materials": 2
+  },
+  "Pure/B": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/B": {
+    "triangles": 1760,
+    "materials": 1
+  },
+  "Pure/C": {
+    "triangles": 1656,
+    "materials": 3
+  },
+  "Everyday/C": {
+    "triangles": 2652,
+    "materials": 5
+  },
+  "Pure/N": {
+    "triangles": 3152,
+    "materials": 4
+  },
+  "Everyday/N": {
+    "triangles": 4600,
+    "materials": 4
+  },
+  "Pure/O": {
+    "triangles": 3180,
+    "materials": 4
+  },
+  "Everyday/O": {
+    "triangles": 1672,
+    "materials": 4
+  },
+  "Pure/F": {
+    "triangles": 3532,
+    "materials": 5
+  },
+  "Everyday/F": {
+    "triangles": 1016,
+    "materials": 3
+  },
+  "Pure/Ne": {
+    "triangles": 3228,
+    "materials": 4
+  },
+  "Everyday/Ne": {
+    "triangles": 236,
+    "materials": 3
+  },
+  "Pure/Na": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Na": {
+    "triangles": 4632,
+    "materials": 4
+  },
+  "Pure/Mg": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Mg": {
+    "triangles": 564,
+    "materials": 3
+  },
+  "Pure/Al": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Al": {
+    "triangles": 3708,
+    "materials": 4
+  },
+  "Pure/Si": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/Si": {
+    "triangles": 5292,
+    "materials": 4
+  },
+  "Pure/P": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/P": {
+    "triangles": 3044,
+    "materials": 5
+  },
+  "Pure/S": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/S": {
+    "triangles": 4296,
+    "materials": 4
+  },
+  "Pure/Cl": {
+    "triangles": 3576,
+    "materials": 5
+  },
+  "Everyday/Cl": {
+    "triangles": 488,
+    "materials": 2
+  },
+  "Pure/Ar": {
+    "triangles": 3216,
+    "materials": 4
+  },
+  "Everyday/Ar": {
+    "triangles": 5960,
+    "materials": 4
+  },
+  "Pure/K": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/K": {
+    "triangles": 828,
+    "materials": 2
+  },
+  "Pure/Ca": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Ca": {
+    "triangles": 794,
+    "materials": 2
+  },
+  "Pure/Sc": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Sc": {
+    "triangles": 1900,
+    "materials": 3
+  },
+  "Pure/Ti": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ti": {
+    "triangles": 1408,
+    "materials": 2
+  },
+  "Pure/V": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/V": {
+    "triangles": 936,
+    "materials": 2
+  },
+  "Pure/Cr": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Cr": {
+    "triangles": 1252,
+    "materials": 1
+  },
+  "Pure/Mn": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Mn": {
+    "triangles": 1676,
+    "materials": 4
+  },
+  "Pure/Fe": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Fe": {
+    "triangles": 1276,
+    "materials": 1
+  },
+  "Pure/Co": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Co": {
+    "triangles": 640,
+    "materials": 1
+  },
+  "Pure/Ni": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ni": {
+    "triangles": 1676,
+    "materials": 4
+  },
+  "Pure/Cu": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Cu": {
+    "triangles": 3904,
+    "materials": 2
+  },
+  "Pure/Zn": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Zn": {
+    "triangles": 550,
+    "materials": 1
+  },
+  "Pure/Ga": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ga": {
+    "triangles": 5292,
+    "materials": 4
+  },
+  "Pure/Ge": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/Ge": {
+    "triangles": 6924,
+    "materials": 3
+  },
+  "Pure/As": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/As": {
+    "triangles": 440,
+    "materials": 3
+  },
+  "Pure/Se": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/Se": {
+    "triangles": 1404,
+    "materials": 2
+  },
+  "Pure/Br": {
+    "triangles": 3654,
+    "materials": 5
+  },
+  "Everyday/Br": {
+    "triangles": 3464,
+    "materials": 3
+  },
+  "Pure/Kr": {
+    "triangles": 3212,
+    "materials": 4
+  },
+  "Everyday/Kr": {
+    "triangles": 5960,
+    "materials": 4
+  },
+  "Pure/Rb": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Rb": {
+    "triangles": 2360,
+    "materials": 5
+  },
+  "Pure/Sr": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Sr": {
+    "triangles": 378,
+    "materials": 3
+  },
+  "Pure/Y": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Y": {
+    "triangles": 1080,
+    "materials": 3
+  },
+  "Pure/Zr": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Zr": {
+    "triangles": 1272,
+    "materials": 3
+  },
+  "Pure/Nb": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Nb": {
+    "triangles": 748,
+    "materials": 2
+  },
+  "Pure/Mo": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Mo": {
+    "triangles": 3258,
+    "materials": 1
+  },
+  "Pure/Tc": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Tc": {
+    "triangles": 3012,
+    "materials": 5
+  },
+  "Pure/Ru": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ru": {
+    "triangles": 1280,
+    "materials": 3
+  },
+  "Pure/Rh": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Rh": {
+    "triangles": 2880,
+    "materials": 2
+  },
+  "Pure/Pd": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Pd": {
+    "triangles": 2880,
+    "materials": 2
+  },
+  "Pure/Ag": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ag": {
+    "triangles": 896,
+    "materials": 1
+  },
+  "Pure/Cd": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Cd": {
+    "triangles": 1676,
+    "materials": 4
+  },
+  "Pure/In": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/In": {
+    "triangles": 1080,
+    "materials": 3
+  },
+  "Pure/Sn": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Sn": {
+    "triangles": 5040,
+    "materials": 1
+  },
+  "Pure/Sb": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/Sb": {
+    "triangles": 1812,
+    "materials": 3
+  },
+  "Pure/Te": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/Te": {
+    "triangles": 1404,
+    "materials": 2
+  },
+  "Pure/I": {
+    "triangles": 1286,
+    "materials": 3
+  },
+  "Everyday/I": {
+    "triangles": 4632,
+    "materials": 4
+  },
+  "Pure/Xe": {
+    "triangles": 3236,
+    "materials": 4
+  },
+  "Everyday/Xe": {
+    "triangles": 1836,
+    "materials": 4
+  },
+  "Pure/Cs": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Cs": {
+    "triangles": 2360,
+    "materials": 5
+  },
+  "Pure/Ba": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Ba": {
+    "triangles": 1092,
+    "materials": 3
+  },
+  "Pure/La": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/La": {
+    "triangles": 6924,
+    "materials": 3
+  },
+  "Pure/Ce": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ce": {
+    "triangles": 564,
+    "materials": 3
+  },
+  "Pure/Pr": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Pr": {
+    "triangles": 480,
+    "materials": 1
+  },
+  "Pure/Nd": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Nd": {
+    "triangles": 748,
+    "materials": 2
+  },
+  "Pure/Pm": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Pm": {
+    "triangles": 2360,
+    "materials": 5
+  },
+  "Pure/Sm": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Sm": {
+    "triangles": 748,
+    "materials": 2
+  },
+  "Pure/Eu": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Eu": {
+    "triangles": 1080,
+    "materials": 3
+  },
+  "Pure/Gd": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Gd": {
+    "triangles": 3072,
+    "materials": 5
+  },
+  "Pure/Tb": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Tb": {
+    "triangles": 1080,
+    "materials": 3
+  },
+  "Pure/Dy": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Dy": {
+    "triangles": 748,
+    "materials": 2
+  },
+  "Pure/Ho": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ho": {
+    "triangles": 1984,
+    "materials": 4
+  },
+  "Pure/Er": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Er": {
+    "triangles": 1984,
+    "materials": 4
+  },
+  "Pure/Tm": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Tm": {
+    "triangles": 1984,
+    "materials": 4
+  },
+  "Pure/Yb": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Yb": {
+    "triangles": 1984,
+    "materials": 4
+  },
+  "Pure/Lu": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Lu": {
+    "triangles": 1836,
+    "materials": 2
+  },
+  "Pure/Hf": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Hf": {
+    "triangles": 5292,
+    "materials": 4
+  },
+  "Pure/Ta": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ta": {
+    "triangles": 852,
+    "materials": 2
+  },
+  "Pure/W": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/W": {
+    "triangles": 5960,
+    "materials": 4
+  },
+  "Pure/Re": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Re": {
+    "triangles": 432,
+    "materials": 1
+  },
+  "Pure/Os": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Os": {
+    "triangles": 504,
+    "materials": 2
+  },
+  "Pure/Ir": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Ir": {
+    "triangles": 9016,
+    "materials": 2
+  },
+  "Pure/Pt": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Pt": {
+    "triangles": 640,
+    "materials": 1
+  },
+  "Pure/Au": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Au": {
+    "triangles": 640,
+    "materials": 1
+  },
+  "Pure/Hg": {
+    "triangles": 3722,
+    "materials": 5
+  },
+  "Everyday/Hg": {
+    "triangles": 2572,
+    "materials": 4
+  },
+  "Pure/Tl": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Tl": {
+    "triangles": 5292,
+    "materials": 4
+  },
+  "Pure/Pb": {
+    "triangles": 1292,
+    "materials": 3
+  },
+  "Everyday/Pb": {
+    "triangles": 1192,
+    "materials": 5
+  },
+  "Pure/Bi": {
+    "triangles": 4140,
+    "materials": 5
+  },
+  "Everyday/Bi": {
+    "triangles": 3996,
+    "materials": 4
+  },
+  "Pure/Po": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Po": {
+    "triangles": 2924,
+    "materials": 2
+  },
+  "Pure/At": {
+    "triangles": 3788,
+    "materials": 5
+  },
+  "Everyday/At": {
+    "triangles": 3788,
+    "materials": 5
+  },
+  "Pure/Rn": {
+    "triangles": 3276,
+    "materials": 4
+  },
+  "Everyday/Rn": {
+    "triangles": 1268,
+    "materials": 3
+  },
+  "Pure/Fr": {
+    "triangles": 3768,
+    "materials": 5
+  },
+  "Everyday/Fr": {
+    "triangles": 3768,
+    "materials": 5
+  },
+  "Pure/Ra": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Ra": {
+    "triangles": 2360,
+    "materials": 5
+  },
+  "Pure/Ac": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Ac": {
+    "triangles": 3788,
+    "materials": 5
+  },
+  "Pure/Th": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Th": {
+    "triangles": 3736,
+    "materials": 4
+  },
+  "Pure/Pa": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Pa": {
+    "triangles": 3876,
+    "materials": 5
+  },
+  "Pure/U": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/U": {
+    "triangles": 108,
+    "materials": 1
+  },
+  "Pure/Np": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Np": {
+    "triangles": 3784,
+    "materials": 5
+  },
+  "Pure/Pu": {
+    "triangles": 2172,
+    "materials": 5
+  },
+  "Everyday/Pu": {
+    "triangles": 2004,
+    "materials": 2
+  },
+  "Pure/Am": {
+    "triangles": 3824,
+    "materials": 5
+  },
+  "Everyday/Am": {
+    "triangles": 1772,
+    "materials": 2
+  },
+  "Pure/Cm": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Everyday/Cm": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Pure/Bk": {
+    "triangles": 3816,
+    "materials": 5
+  },
+  "Everyday/Bk": {
+    "triangles": 3816,
+    "materials": 5
+  },
+  "Pure/Cf": {
+    "triangles": 3820,
+    "materials": 5
+  },
+  "Everyday/Cf": {
+    "triangles": 3820,
+    "materials": 5
+  },
+  "Pure/Es": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Everyday/Es": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Pure/Fm": {
+    "triangles": 3816,
+    "materials": 5
+  },
+  "Everyday/Fm": {
+    "triangles": 3816,
+    "materials": 5
+  },
+  "Pure/Md": {
+    "triangles": 3804,
+    "materials": 5
+  },
+  "Everyday/Md": {
+    "triangles": 3804,
+    "materials": 5
+  },
+  "Pure/No": {
+    "triangles": 3776,
+    "materials": 5
+  },
+  "Everyday/No": {
+    "triangles": 3776,
+    "materials": 5
+  },
+  "Pure/Lr": {
+    "triangles": 3752,
+    "materials": 5
+  },
+  "Everyday/Lr": {
+    "triangles": 3752,
+    "materials": 5
+  },
+  "Pure/Rf": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Everyday/Rf": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Pure/Db": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Everyday/Db": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Pure/Sg": {
+    "triangles": 3948,
+    "materials": 5
+  },
+  "Everyday/Sg": {
+    "triangles": 3948,
+    "materials": 5
+  },
+  "Pure/Bh": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Everyday/Bh": {
+    "triangles": 3848,
+    "materials": 5
+  },
+  "Pure/Hs": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Everyday/Hs": {
+    "triangles": 3812,
+    "materials": 5
+  },
+  "Pure/Mt": {
+    "triangles": 3800,
+    "materials": 5
+  },
+  "Everyday/Mt": {
+    "triangles": 3800,
+    "materials": 5
+  },
+  "Pure/Ds": {
+    "triangles": 3824,
+    "materials": 5
+  },
+  "Everyday/Ds": {
+    "triangles": 3824,
+    "materials": 5
+  },
+  "Pure/Rg": {
+    "triangles": 3960,
+    "materials": 5
+  },
+  "Everyday/Rg": {
+    "triangles": 3960,
+    "materials": 5
+  },
+  "Pure/Cn": {
+    "triangles": 3808,
+    "materials": 5
+  },
+  "Everyday/Cn": {
+    "triangles": 3808,
+    "materials": 5
+  },
+  "Pure/Nh": {
+    "triangles": 3776,
+    "materials": 5
+  },
+  "Everyday/Nh": {
+    "triangles": 3776,
+    "materials": 5
+  },
+  "Pure/Fl": {
+    "triangles": 3724,
+    "materials": 5
+  },
+  "Everyday/Fl": {
+    "triangles": 3724,
+    "materials": 5
+  },
+  "Pure/Mc": {
+    "triangles": 3800,
+    "materials": 5
+  },
+  "Everyday/Mc": {
+    "triangles": 3800,
+    "materials": 5
+  },
+  "Pure/Lv": {
+    "triangles": 3720,
+    "materials": 5
+  },
+  "Everyday/Lv": {
+    "triangles": 3720,
+    "materials": 5
+  },
+  "Pure/Ts": {
+    "triangles": 3796,
+    "materials": 5
+  },
+  "Everyday/Ts": {
+    "triangles": 3796,
+    "materials": 5
+  },
+  "Pure/Og": {
+    "triangles": 3928,
+    "materials": 5
+  },
+  "Everyday/Og": {
+    "triangles": 3928,
+    "materials": 5
+  }
+}

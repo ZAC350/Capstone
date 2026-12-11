@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>9.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UnityManagedPath Condition="'$(UnityManagedPath)' == ''">C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed/UnityEngine</UnityManagedPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Assets/ChemistryVRLab/Quizzes/Core/*.cs" />
+    <Compile Include="../../../Assets/ChemistryVRLab/Quizzes/UnityBridge/*.cs" />
+    <Compile Include="../../../Assets/ChemistryVRLab/Scripts/ChemistryElementRecord.cs" />
+    <Compile Include="../../../Assets/ChemistryVRLab/Scripts/ChemistryElementLibrary.cs" />
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(UnityManagedPath)/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
